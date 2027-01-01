@@ -8,11 +8,11 @@
 | Brand | NETCITY |
 | Website | http://net-city.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-31 |
+| LastScraped | 2027-01-01 |
 
 ## Jobs (0)
 
 _No jobs found._
 
 ---
-_Generated at 2026-12-31T13:46:53Z_
+_Generated at 2027-01-01T14:21:20Z_
